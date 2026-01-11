@@ -1,0 +1,10 @@
+jupyter
+notebook
+matplotlib
+numpy
+pandas
+seaborn
+python-dotenv
+scikit-learn
+autograd
+imblearn

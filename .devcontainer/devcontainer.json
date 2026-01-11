@@ -1,0 +1,16 @@
+{
+  "name": "Advanced ML DevContainer",
+  "dockerComposeFile": ["docker-compose.yml"],
+  "service": "app",
+  "workspaceFolder": "/aml_workspace",
+  "settings": {
+    "terminal.integrated.shell.linux": "/bin/bash"
+  },
+  "extensions": [
+    "ms-python.python",
+    "ms-toolsai.jupyter",
+    "mechatroner.rainbow-csv"
+  ],
+  "postCreateCommand": "pip install --upgrade pip",
+  "remoteUser": "devuser"
+}
