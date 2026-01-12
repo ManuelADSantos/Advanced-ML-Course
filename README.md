@@ -53,4 +53,3 @@ This repository contains materials, notebooks, datasets, and project statements 
 #### Project 2
 - Second course project, including the statement and solution notebook.
 - `ACA_Project2_ManuelSantos.ipynb`, `ACA_Project2_ManuelSantos.pdf`, `_ACA__TP2_Enunciado_2022.pdf`
-</details>
